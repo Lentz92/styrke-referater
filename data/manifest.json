@@ -972,6 +972,15 @@
   "sha256": "d3bfcd98747d2a3e593452e7443e9f5a4893185551a1723a36f52c22e3929a4a"
  },
  {
+  "id": "IPFinformationsmøde2026",
+  "organ": "dif_internationalt",
+  "title": "IPF informationsmøde d. 8 november 2026",
+  "date": "2026-11-08",
+  "path": "referater/dif_internationalt/IPFinformationsmøde2026.pdf",
+  "url": "https://filer.styrke.dk/referater/dif_internationalt/IPFinformationsm%C3%B8de2026.pdf",
+  "sha256": "e869f6f0e6c6bde14b5b8bf842817923ce1016ffe9766c48ca1747d1979818a5"
+ },
+ {
   "id": "refdom12092023",
   "organ": "dommerudvalg",
   "title": "Referat fra d. 12 september 2023",
@@ -1114,6 +1123,15 @@
   "path": "referater/dommerudvalg/refdom20082026.pdf",
   "url": "https://filer.styrke.dk/referater/refdom20082026.pdf",
   "sha256": "103fa98cc19b8facc2e155ba07daa42adb0be760f84255aafa621d1133ca24ce"
+ },
+ {
+  "id": "refdom30102026",
+  "organ": "dommerudvalg",
+  "title": "Referat fra d. 30 oktober 2026",
+  "date": "2026-10-30",
+  "path": "referater/dommerudvalg/refdom30102026.pdf",
+  "url": "https://filer.styrke.dk/referater/refdom30102026.pdf",
+  "sha256": "99ffbe8cbce8a4036df92b401d301040345fcc4bc9cab3340ed8bccdbe7678e3"
  },
  {
   "id": "elite13022009",
@@ -2068,6 +2086,15 @@
   "path": "referater/staevneudvalg/refstaevne20082026.pdf",
   "url": "https://filer.styrke.dk/referater/refstaevne20082026.pdf",
   "sha256": "0fc4414a7a6c9d4d73e998442fea2c750a6ca6f99cb18fa3dcf8467874023e27"
+ },
+ {
+  "id": "refstaevne30102026",
+  "organ": "staevneudvalg",
+  "title": "Referat fra d. 30 oktober 2026",
+  "date": "2026-10-30",
+  "path": "referater/staevneudvalg/refstaevne30102026.pdf",
+  "url": "https://filer.styrke.dk/referater/refstaevne30102026.pdf",
+  "sha256": "36cb5f4e066e989e3c726b5d4f4ed7c18ee4d5bdf3459ae8ec7f5ee1b76bf25b"
  },
  {
   "id": "refudstyr30012025",

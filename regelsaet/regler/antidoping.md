@@ -4,6 +4,17 @@
 
 Alle regler i området med fuld tekst og historik – også dem, der ikke længere gælder. Årssiderne viser, hvad der gjaldt i et bestemt år.
 
+<a id="regel/behandling-af-dopingsager-i-dif"></a>
+### Behandling af dopingsager i DIF
+
+**I kraft**
+
+DIF's love ændres, så de lever op til World Anti-Doping Code 2027, når den træder i kraft i Danmark. Dopingnævnet og Motionsdopingnævnet udgår som organer under DIF, DIF's Appelinstans behandler ikke længere dopingsager, og henvisninger til Dopingnævnet og motionsdopingreglementet udgår af DIF's regelsæt.
+
+*Eksternt krav · vedtaget 02.11.2026 af DIF/IPF/EPF (alle stemte for)*
+
+- 02.11.2026 · indført: Dopingnævn og Motionsdopingnævn udgår; tilpasning til WADA-kode 2027 · [dif_budgetmoede_2026 s. 1](https://filer.styrke.dk/referater/dif_internationalt/dif_budgetmoede_2026.pdf#page=1)
+
 <a id="regel/bundethed-af-ipf-s-antidopingregler-i-vedtaegterne"></a>
 ### Bundethed af IPF's antidopingregler
 
@@ -178,16 +189,5 @@ Fra 2009 tilskrives positive dopingprøver blandt motionister ikke længere spec
 *Eksternt krav · vedtaget 09.03.2008 af Repræsentantskabet*
 
 - 09.03.2008 · indført: motionisters positive prøver tilskrives ikke specialforbund fra 2009 (fra 01.01.2009) · [repref2008 s. 1](https://filer.styrke.dk/referater/repref2008.PDF#page=1)
-
-<a id="regel/behandling-af-dopingsager-i-dif"></a>
-### Behandling af dopingsager i DIF
-
-**Ikke længere i kraft**
-
-DIF's love ændres, så de lever op til World Anti-Doping Code 2027, når den træder i kraft i Danmark. Dopingnævnet og Motionsdopingnævnet udgår som organer under DIF, DIF's Appelinstans behandler ikke længere dopingsager, og henvisninger til Dopingnævnet og motionsdopingreglementet udgår af DIF's regelsæt.
-
-*Eksternt krav · vedtaget 02.11.2026 af DIF/IPF/EPF (alle stemte for)*
-
-- 02.11.2026 · indført: Dopingnævn og Motionsdopingnævn udgår; tilpasning til WADA-kode 2027 · [dif_budgetmoede_2026 s. 1](https://filer.styrke.dk/referater/dif_internationalt/dif_budgetmoede_2026.pdf#page=1)
 
 ⚠ ved en kilde betyder, at Claudes citat ikke kunne genfindes ordret i referatet.

@@ -294,12 +294,13 @@ De 4 bedste hold i hver afdeling deltager i finalen om DM-hold udstyr og DM RAW,
 
 **I kraft**
 
-Danske mesterskaber afholdes som udgangspunkt skiftevis i Øst- og Vestdanmark. Stævneudvalget kan fravige dette, hvis ingen kvalificerede klubber har budt ind. To eller flere klubber kan samarbejde om et mesterskab.
+Danske mesterskaber afholdes som udgangspunkt skiftevis i Øst- og Vestdanmark. Er et mesterskab afholdt i øst det ene år, skal det som udgangspunkt afholdes af en klub i vest det følgende år (og omvendt); det gælder også DM klassisk for junior og DM klassisk for sub-junior og masters. Stævneudvalget kan fravige dette, hvis ingen kvalificerede klubber har budt ind. To eller flere klubber kan samarbejde om et mesterskab.
 
-*Bestyrelsesbeslutning · vedtaget 13.01.2024 af Bestyrelsen · senest bekræftet 16.05.2024*
+*Bestyrelsesbeslutning · vedtaget 13.01.2024 af Bestyrelsen · senest bekræftet 30.10.2026*
 
 - 13.01.2024 · indført: DM skiftevis øst og vest; klubber kan samarbejde · [refbest_130124 s. 3](https://filer.styrke.dk/referater/refbest_130124.pdf#page=3)
 - 16.05.2024 · bekræftet: skiftevis øst og vest bekræftet · [refstaevne16052024 s. 1](https://filer.styrke.dk/referater/refstaevne16052024.pdf#page=1)
+- 30.10.2026 · bekræftet: rotation bekræftet; Ares' ansøgning om klassisk junior/SJ+M-DM 2027 afvist · [refstaevne30102026 s. 2](https://filer.styrke.dk/referater/refstaevne30102026.pdf#page=2)
 
 <a id="regel/handlingsplan-for-akutte-haendelser"></a>
 ### Handlingsplan for akutte hændelser ved stævner

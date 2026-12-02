@@ -1,7 +1,7 @@
 {
  "kategori": "dommere",
  "version": 7,
- "input_hash": "3d07d6e80f763f5354ee8073be3beb88c425e9f53700692083e1017f760c6da1",
+ "input_hash": "34a861f7f9b53ebc1a7aff5eca68428b3fcde411c6b2b46d371b54611d7d173e",
  "model": "claude-opus-5-5",
  "provenance": {
   "model": "claude-opus-5-5",
@@ -684,7 +684,7 @@
    "titel": "A-dommerprøve",
    "slug": "a-dommerprøve-2",
    "vigtig": true,
-   "note": null,
+   "note": "Referatet nævner næste møde 7. januar 2026, så mødet var muligvis 30. oktober 2025 og ikke 2026.",
    "versioner": [
     {
      "ref": "refbest_091119#6",
@@ -701,6 +701,19 @@
      "kort": "krav bekræftet uændret",
      "kort_regel": "2 års B-dømning; teori 90/100, praktik 90 % rigtige",
      "dhash": "9fe87eed5c83"
+    },
+    {
+     "ref": "refdom30102026#3",
+     "effekt": "aendret",
+     "tekst": "B-dommere, der har dømt regelmæssigt i 2 år, kan anmode om A-dommerprøve. Prøven har en teoretisk del med mindst 90 af 100 point og en praktisk prøve ved et efterfølgende stævne med 25 forsøg i squat og 15 i både bænkpres og dødløft (fra 2. forsøg), med mindst 90 % rigtige afgørelser. Den praktiske prøve kan kun afholdes ved stævner med en jury til stede. Kandidaten eksamineres efter gældende regler af et jurymedlem med mindst 2 års erfaring som A-dommer, og det underskrevne bedømmelsesskema sendes til dommerudvalget umiddelbart efter eksamenen.",
+     "kort": "praktisk prøve kun ved stævner med jury; jurymedlem eksaminerer",
+     "kort_regel": "teori 90/100, praktik 90 % ved jurystævne, erfaren A-dommer",
+     "dhash": "a9a0166439d2",
+     "updated": {
+      "model": "claude-opus-5-5",
+      "prompt": "0324fe12d2df",
+      "time": "2026-12-02T00:44:20+00:00"
+     }
     }
    ]
   },
@@ -708,7 +721,7 @@
    "titel": "Indstilling til A-dommerprøve",
    "slug": "a-dommerprøve",
    "vigtig": true,
-   "note": null,
+   "note": "Referatet af mødet med 10-stævnekravet angiver næste møde til 7. januar 2026. Det tyder på, at mødet blev holdt i 2025 og ikke 30.10.2026 som registreret.",
    "versioner": [
     {
      "ref": "refdom07012025#1",
@@ -741,6 +754,19 @@
      "kort": "præciseret tekst indført i Regler for dommerudvalget",
      "kort_regel": "indstilling vurderes af dommerudvalget, som kontakter dommeren",
      "dhash": "f29d0676e7d7"
+    },
+    {
+     "ref": "refdom30102026#2",
+     "effekt": "aendret",
+     "tekst": "B-dommere indstilles af klubformanden til dommerudvalget; kun klubløse dommere kan indstille sig selv. En B-dommer skal have dømt ved mindst 10 stævner under DSF, før vedkommende kan komme i betragtning til tilmelding til A-dommerprøven. Dommerudvalget gennemgår tilmeldingerne, vurderer den enkelte indstilling og retter derefter henvendelse til dommeren. Processen står i Regler for dommerudvalget.",
+     "kort": "krav om mindst 10 dømte DSF-stævner før indstilling",
+     "kort_regel": "mindst 10 DSF-stævner; dommerudvalget vurderer indstillingen",
+     "dhash": "a8ce82ea54ce",
+     "updated": {
+      "model": "claude-opus-5-5",
+      "prompt": "0324fe12d2df",
+      "time": "2026-12-02T00:44:20+00:00"
+     }
     }
    ]
   },
@@ -1199,8 +1225,135 @@
      "dhash": "9b5878eac619"
     }
    ]
+  },
+  {
+   "titel": "Registrering af dommergerninger ved stævner uden for DSF",
+   "slug": "registrering-af-dommergerninger-ved-stævner-uden-for-dsf",
+   "vigtig": true,
+   "note": "Referatet nævner næste møde 7. januar 2026, så mødet er muligvis holdt i 2025 og ikke på den registrerede dato.",
+   "versioner": [
+    {
+     "ref": "refdom30102026#1",
+     "effekt": "forkastet",
+     "tekst": null,
+     "kort": "afvist at registrere dommergerninger ved Øresundscuppen under DSF",
+     "kort_regel": null,
+     "dhash": "c18b36ba5c04",
+     "updated": {
+      "model": "claude-opus-5-5",
+      "prompt": "0324fe12d2df",
+      "time": "2026-12-02T00:44:20+00:00"
+     }
+    }
+   ]
   }
  ],
  "udeladt": [],
- "ikke_tildelt": []
+ "ikke_tildelt": [],
+ "inputs": {
+  "490#28": "5ec827113208",
+  "refbest_05122009#2": "b371233a3e38",
+  "refbest_080123#1": "b76d8c443729",
+  "refbest_080123#3": "91ca16da573c",
+  "refbest_08022015#5": "5073c803f8fe",
+  "refbest_080325#1": "f8312454da3b",
+  "refbest_080325#2": "f875594ddf1c",
+  "refbest_080325#3": "6ef90493d65d",
+  "refbest_09022014#3": "ca8ca76260e0",
+  "refbest_091119#12": "ec6516129dd7",
+  "refbest_091119#6": "4e1ca107cd96",
+  "refbest_091119#7": "a19f86ff8d0b",
+  "refbest_091119#8": "3fb10e843bf7",
+  "refbest_10122016#5": "10345ad9d7ae",
+  "refbest_11102015#4": "b2b391729979",
+  "refbest_12062016#3": "558eb9925dc2",
+  "refbest_13092009#5": "04097016cdb8",
+  "refbest_13092009#9": "c2c47a132168",
+  "refbest_14012017#3": "1c1a4ca9f12f",
+  "refbest_140424#1": "9df4ca752717",
+  "refbest_151224#2": "c07a19add050",
+  "refbest_17092016#7": "f7e7038c1336",
+  "refbest_221023#10": "2870360e0e15",
+  "refbest_221023#11": "6a35f52c3dd3",
+  "refbest_221023#12": "f05e18becad4",
+  "refbest_221023#2": "77a6c007733f",
+  "refbest_221023#3": "f3a9491f8720",
+  "refbest_221023#7": "efb8ba395892",
+  "refbest_221023#8": "3376f5d56540",
+  "refbest_221023#9": "1344e3575c42",
+  "refbest_231125#8": "ff70d9a369e0",
+  "refbest_290826.2#2": "731cd1e65fa9",
+  "refbest_30052010#1": "6ee328ff2b3a",
+  "refbest_310722#1": "8e239e0489db",
+  "refbest_310819#4": "f4f6075ee446",
+  "refdom01102024#1": "f83e93ad98ed",
+  "refdom02072024_2#1": "b07138a31ff8",
+  "refdom02072024_2#2": "418578f4cb96",
+  "refdom02072024_2#3": "4efd8b49cb76",
+  "refdom02072024_2#4": "b8acc8329e13",
+  "refdom02072024_2#5": "9e07e9d0ea39",
+  "refdom03072025#4": "e6a86df3dc05",
+  "refdom04062026#2": "efcab56b5c5a",
+  "refdom04062026#3": "7da5cba6a308",
+  "refdom04062026#5": "9bbf1c066598",
+  "refdom05032024#1": "a247bb449d31",
+  "refdom05032024#2": "e26859aad2df",
+  "refdom05032024#3": "7adb2cd8c49f",
+  "refdom05032024#4": "fea96e7b814a",
+  "refdom05032024#5": "95424e50c19a",
+  "refdom05032024#7": "acf89ba1ce66",
+  "refdom05032024#8": "0ee510d666d5",
+  "refdom07012025#1": "1cb90d7d6dc2",
+  "refdom07012025#3": "5485bafd1549",
+  "refdom08042025#1": "b95d58593a0b",
+  "refdom08042025#2": "fd104db76e44",
+  "refdom08042025#3": "3a31ef440891",
+  "refdom08042025#4": "3d2a35b6b728",
+  "refdom12032026#3": "9ad39cbd6d11",
+  "refdom12032026#4": "30cc20bd0c69",
+  "refdom12032026#5": "a3f8a6a1ccba",
+  "refdom12032026#6": "763e8029067f",
+  "refdom12092023#1": "73fd0c1a5903",
+  "refdom12092023#3": "a585a0545035",
+  "refdom12092023#4": "e39e83b24638",
+  "refdom12092023#5": "36dd82d718ef",
+  "refdom12092023#6": "8d9deefea8a8",
+  "refdom16122025#1": "784139da0e16",
+  "refdom16122025#2": "102e967c750f",
+  "refdom16122025#3": "c8258c047cb7",
+  "refdom16122025#4": "bdb58bacf72a",
+  "refdom16122025#5": "01046686475d",
+  "refdom18092025#1": "95ba046c4ac1",
+  "refdom18092025#4": "0be325e26b46",
+  "refdom20082026#1": "c2630c16505a",
+  "refdom20082026#2": "9cba23389f38",
+  "refdom28012025#1": "c3b50f12bc4d",
+  "refdom28012025#2": "5dd4bb0a8179",
+  "refdom28012025#3": "e53dbc3047a5",
+  "refdom28012025#4": "7489792ece5a",
+  "refdom28012025#5": "03aee9e31e28",
+  "refdom28032024#1": "d95f8687e69f",
+  "refdom28032024#3": "594cff9cf450",
+  "refdom28032024#4": "9091f8b343bf",
+  "refdom28032024#5": "518baa936a9e",
+  "refdom28032024#6": "938da4295772",
+  "refdom28032024#7": "fe5f0f5d569f",
+  "refdom30102026#1": "6a15cae103a2",
+  "refdom30102026#2": "224f312ce557",
+  "refdom30102026#3": "5fc1143cb1fa",
+  "refstaevne10092024#1": "8b5979a64228",
+  "refstaevne16122025#4": "9c212fd32288",
+  "rep2018#13": "e32001497624",
+  "rep2018#14": "52d4eccba264",
+  "rep2018#3": "71eb2d684aa4",
+  "rep2021#4": "926a5cf40cf4",
+  "rep2022#14": "04f719a66a14",
+  "rep2023#8": "bd4ea3fc7842",
+  "rep2025#17": "2ab77e518d44",
+  "rep2025#19": "29741263f216",
+  "rep2026#29": "097727505421",
+  "rep2026#30": "dc262ee24cb2",
+  "repref2008#8": "0c6fe40d53ae",
+  "vm2013#9": "bfab342b5d2a"
+ }
 }

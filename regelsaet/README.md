@@ -1,6 +1,6 @@
 # DSF-regelsæt – oversigt
 
-Opdateret 1. november 2026 ud fra 237 referater og regeldokumenter fra styrke.dk.
+Opdateret 2. december 2026 ud fra 240 referater og regeldokumenter fra styrke.dk.
 
 ## År
 
@@ -9,7 +9,7 @@ Hver årsside starter med, hvad der er nyt det år, og viser derefter de regler,
 | År | Ændringer i året | Centrale regler i kraft | Interne procedurer og detaljer i kraft |
 |---|---|---|---|
 | [2027](2027.md) (kommende) | 3 | 345 | 120 |
-| [2026](2026.md) (indeværende) | 72 | 346 | 120 |
+| [2026](2026.md) (indeværende) | 74 | 347 | 120 |
 | [2025](2025.md) | 58 | 318 | 112 |
 | [2024](2024.md) | 79 | 302 | 105 |
 | [2023](2023.md) | 42 | 277 | 90 |
@@ -35,10 +35,10 @@ Fuld tekst og historik for hver regel:
 
 - [Medlemskab, licens og gebyrer](regler/medlemskab.md) – 45 regler i kraft, 52 i alt
 - [Stævner og konkurrenceregler](regler/staevner.md) – 80 regler i kraft, 96 i alt
-- [Dommere](regler/dommere.md) – 44 regler i kraft, 44 i alt
+- [Dommere](regler/dommere.md) – 44 regler i kraft, 45 i alt
 - [Elite og landshold](regler/elite.md) – 185 regler i kraft, 237 i alt
 - [Master](regler/master.md) – 43 regler i kraft, 47 i alt
-- [Antidoping](regler/antidoping.md) – 15 regler i kraft, 16 i alt
+- [Antidoping](regler/antidoping.md) – 16 regler i kraft, 16 i alt
 - [Forbund og organisation](regler/organisation.md) – 54 regler i kraft, 60 i alt
 
 ## Sådan læses reglerne
@@ -56,7 +56,7 @@ Regler ophæves sjældent formelt, så en regel gælder her, indtil et senere re
 ## Datakvalitet
 
 - Dokumenter der mangler analyse (kør `uv run -m styrke.update` igen): 0
-- Dokumenter uden regelbeslutninger (fx budgetmøder): 35
+- Dokumenter uden regelbeslutninger (fx budgetmøder): 36
 - Beslutninger hvor citatet ikke kunne genfindes ordret (⚠): 4
 - Beslutninger hvor citatet stod på en anden side end Claude angav (siden er rettet): 3
 - Engangsbeslutninger uden for reglerne (kun i data/beslutninger): 22

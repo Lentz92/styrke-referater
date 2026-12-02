@@ -20,12 +20,15 @@ Når en A-dommer skal dømme en rekord i stedet for en B-dommer, skal A-dommeren
 
 **I kraft**
 
-B-dommere, der har dømt regelmæssigt i 2 år, kan anmode om A-dommerprøve. Prøven har en teoretisk del med mindst 90 af 100 point og en praktisk prøve ved et stævne med 25 forsøg i squat og 15 i både bænkpres og dødløft (fra 2. forsøg), med mindst 90 % rigtige afgørelser.
+B-dommere, der har dømt regelmæssigt i 2 år, kan anmode om A-dommerprøve. Prøven har en teoretisk del med mindst 90 af 100 point og en praktisk prøve ved et efterfølgende stævne med 25 forsøg i squat og 15 i både bænkpres og dødløft (fra 2. forsøg), med mindst 90 % rigtige afgørelser. Den praktiske prøve kan kun afholdes ved stævner med en jury til stede. Kandidaten eksamineres efter gældende regler af et jurymedlem med mindst 2 års erfaring som A-dommer, og det underskrevne bedømmelsesskema sendes til dommerudvalget umiddelbart efter eksamenen.
 
-*Bestyrelsesbeslutning · vedtaget 09.11.2019 af Bestyrelsen · senest bekræftet 22.10.2023*
+*Udvalgsbeslutning · vedtaget 30.10.2026 af Dommerudvalget*
 
 - 09.11.2019 · indført: teori 90 point og praktisk prøve 90 % rigtige · [refbest_091119 s. 5](https://filer.styrke.dk/referater/refbest_091119.pdf#page=5)
 - 22.10.2023 · bekræftet: krav bekræftet uændret · [refbest_221023 s. 2](https://filer.styrke.dk/referater/refbest_221023.pdf#page=2)
+- 30.10.2026 · ændret: praktisk prøve kun ved stævner med jury; jurymedlem eksaminerer · [refdom30102026 s. 2](https://filer.styrke.dk/referater/refdom30102026.pdf#page=2)
+
+> **Bemærk:** Referatet nævner næste møde 7. januar 2026, så mødet var muligvis 30. oktober 2025 og ikke 2026.
 
 <a id="regel/afholdelse-af-dommerproever"></a>
 ### Afholdelse af dommerprøver
@@ -268,14 +271,17 @@ Stævnelederen skal informere dommerudvalget om eventuelle ændringer i dommerp�
 
 **I kraft**
 
-B-dommere indstilles af klubformanden til dommerudvalget; kun klubløse dommere kan indstille sig selv. Dommerudvalget vurderer den enkelte indstilling og retter derefter henvendelse til dommeren. Den præciserede proces står i Regler for dommerudvalget.
+B-dommere indstilles af klubformanden til dommerudvalget; kun klubløse dommere kan indstille sig selv. En B-dommer skal have dømt ved mindst 10 stævner under DSF, før vedkommende kan komme i betragtning til tilmelding til A-dommerprøven. Dommerudvalget gennemgår tilmeldingerne, vurderer den enkelte indstilling og retter derefter henvendelse til dommeren. Processen står i Regler for dommerudvalget.
 
-*Udvalgsbeslutning · vedtaget 28.01.2025 af Dommerudvalget · senest bekræftet 08.04.2025*
+*Udvalgsbeslutning · vedtaget 30.10.2026 af Dommerudvalget*
 
 - 07.01.2025 · indført: kun klubløse indstiller sig selv; ellers klubformand · [refdom07012025 s. 1](https://filer.styrke.dk/referater/refdom07012025.pdf#page=1)
 - 28.01.2025 · ændret: dommerudvalget vurderer indstillingen og kontakter dommeren · [refdom28012025 s. 4](https://filer.styrke.dk/referater/refdom28012025.pdf#page=4)
 - 08.03.2025 · bekræftet: bestyrelsen godkender; tilføjes indbydelser · [refbest_080325 s. 3](https://filer.styrke.dk/referater/refbest_080325.pdf#page=3)
 - 08.04.2025 · bekræftet: præciseret tekst indført i Regler for dommerudvalget · [refdom08042025 s. 2](https://filer.styrke.dk/referater/refdom08042025.pdf#page=2)
+- 30.10.2026 · ændret: krav om mindst 10 dømte DSF-stævner før indstilling · [refdom30102026 s. 1](https://filer.styrke.dk/referater/refdom30102026.pdf#page=1)
+
+> **Bemærk:** Referatet af mødet med 10-stævnekravet angiver næste møde til 7. januar 2026. Det tyder på, at mødet blev holdt i 2025 og ikke 30.10.2026 som registreret.
 
 <a id="regel/jury-og-dommere-ved-officielle-staevner"></a>
 ### Jury ved officielle stævner
@@ -550,5 +556,16 @@ Under afsnittet om internationale dommere tilføjes en bemærkning om, at påsat
 *Udvalgsbeslutning · vedtaget 16.12.2025 af Dommerudvalget*
 
 - 16.12.2025 · indført: kan trækkes tilbage ved få deltagende løftere · [refdom16122025 s. 1](https://filer.styrke.dk/referater/refdom16122025.pdf#page=1)
+
+<a id="regel/registrering-af-dommergerninger-ved-staevner-uden-for-dsf"></a>
+### Registrering af dommergerninger ved stævner uden for DSF
+
+**Kun forslag – aldrig vedtaget**
+
+Det blev overvejet at lade dommergerninger ved Øresundscuppen, et stævne med løftere fra flere lande, registrere under DSF. Det blev afvist, fordi stævnet ikke er tilknyttet DSF's database over stævneresultater og dommerplaner, og fordi DSF-uddannede dommere skal dømme ved DSF-stævner.
+
+- 30.10.2026 · forslag forkastet: afvist at registrere dommergerninger ved Øresundscuppen under DSF · [refdom30102026 s. 1](https://filer.styrke.dk/referater/refdom30102026.pdf#page=1)
+
+> **Bemærk:** Referatet nævner næste møde 7. januar 2026, så mødet er muligvis holdt i 2025 og ikke på den registrerede dato.
 
 ⚠ ved en kilde betyder, at Claudes citat ikke kunne genfindes ordret i referatet.
